@@ -1,0 +1,14 @@
+n = int(input("Enter number of test cases: "))
+
+for i in range(n):
+    try:
+        n1 = int(input("Enter a number: "))
+        s = str(n1)
+        
+        # Check length and starting digit properly
+        if len(s) == 10 and s[0] in ["9", "8", "7"]:
+            print("YES")
+        else:
+            print("NO")
+    except ValueError:
+        print("NO")
